@@ -4,7 +4,14 @@ WeatherNow is a responsive weather dashboard that allows users to search for cit
 
 The application integrates with the OpenWeatherMap API through a secure Vercel serverless backend. It provides real-time weather information, dynamic backgrounds, responsive layouts, and error handling.
 
+**Developer Portfolio:** [Tajudeen Bawumia](https://tajudeen-nextjs-portfolio.vercel.app/)
+
 ## Live Demo
+
+[Open WeatherNow](https://weathernow-phi-five.vercel.app/)
+
+![WeatherNow application screenshot](screenshots/weather-now.jpg)
+
 
 **Production:** https://weathernow-phi-five.vercel.app
 
